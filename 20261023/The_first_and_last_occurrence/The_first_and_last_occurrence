@@ -1,0 +1,43 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main()
+{
+    string n;
+    cin >> n;
+    int index = 0;
+
+    while (n[index] != 'f')
+    {
+        if(index == n.size())
+        {
+            break;
+        }
+        index++;
+    }
+    
+    int a;
+    a = n.size()-1;
+    while(n[a] != 'f')
+    {
+        if(a == -1)
+        {
+            break;
+        }   
+        a--;
+    }
+    
+    if (index == n.size())
+    {
+        cout << endl;
+    }    
+    else if (index == a)
+    {
+        cout << index << endl;
+    }
+    else
+    {
+        cout << index << " " << a << endl;
+    }
+    
+}
