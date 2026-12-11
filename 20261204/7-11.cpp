@@ -10,24 +10,19 @@ int main()
     }
     for(int i = 0;i <a.size();i++)
     {
-        int c=0,e=0,g=0;
-        while(c != a.size()-1)
+        int c=0,d=0,e=-1;
+        while(c!=a.size())
         {
-            if(a[i] == a[e])
-            {
-                g++;
-            }
-            
             c++;
-            e++;
-            if(c == a.size()-1)
+            if(a[i] == a[d])
             {
-                int h = g-1;
-                if(h ==0)
-                {
-                    cout <<a[i]<<" ";
-                }
+                e++;
             }
+            d++;
+        }
+        if(e ==0)
+        {
+            cout << a[i]<<" ";
         }
     }
     

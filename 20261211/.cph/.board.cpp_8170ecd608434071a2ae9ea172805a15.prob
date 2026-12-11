@@ -1,0 +1,1 @@
+{"name":"Local: board","url":"/workspaces/codecat/20261211/board.cpp","tests":[{"id":1796988824932,"input":"7 5\n8 3\n5 6\n1 4\n2 2\n6 8\n3 7\n4 1","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/workspaces/codecat/20261211/board.cpp","group":"local","local":true}
